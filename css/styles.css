@@ -1,0 +1,480 @@
+/* reset general: aquí elimino margenes y paddings por defecto
+   y ajusto el modelo de caja para que width/height incluyan padding y borde */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* estilos generales del body */
+body {
+    font-family: 'Open Sans', sans-serif;
+    /* tipografía principal que voy a usar */
+    background-color: #f5f5f5;
+    /* color base de fondo */
+}
+
+/* header principal */
+.header {
+    display: flex;
+    /* lo organizo en fila */
+    justify-content: space-between;
+    /* separo el título y el menú */
+    align-items: center;
+    /* alineo al centro vertical */
+    background-color: black;
+    /* color de fondo negro */
+    padding: 10px;
+    /* espacio interno */
+}
+
+/* aquí pongo el logo o el título (de momento uso texto) */
+.header__title img {
+    width: 60px;
+    height: auto;
+    cursor: pointer;
+}
+
+/* contenedor de la navegación */
+.header__nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+/* lista de enlaces del menú en escritorio */
+.nav__list {
+    font-size: 18px;
+    display: flex;
+    list-style: none;
+    /* le quito viñetas */
+    gap: 25px;
+    /* espacio entre enlaces */
+}
+
+/* estilos para los enlaces */
+.nav__item a {
+    color: #f5f5f5;
+    padding: 5px 10px;
+    text-decoration: none;
+    /* sin subrayado */
+}
+
+/* efecto hover sobre los enlaces */
+.nav__item a:hover {
+    background-color: #f5f5f5;
+    color: black;
+    transition: 0.5s;
+}
+
+/* icono menú hamburguesa (oculto en escritorio) */
+.nav__menu-icon {
+    color: #f5f5f5;
+    font-size: 25px;
+    display: none;
+    /* se mostrará solo en mobile */
+}
+
+/* icono cerrar dentro del menú lateral (oculto por defecto) */
+.nav__list i {
+    color: #f5f5f5;
+    font-size: 25px;
+    margin-left: 10px;
+    display: none;
+    /* lo muestro en mobile */
+}
+
+/* banner principal: ocupa toda la pantalla */
+.banner {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background: url(../assets/img/banner.jpg) no-repeat center center/cover;
+    top: 0;
+    left: 0;
+    line-height: 45px;
+}
+
+/* contenido del banner (lo centro en medio) */
+.banner__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    width: 40%;
+    min-height: 20%;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* fondo oscuro transparente */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+    /* le doy sombra */
+}
+
+/* títulos y textos dentro del banner más un botón */
+.banner__title,
+.banner__text {
+    color: #f5f5f5;
+    margin: 0;
+    text-align: center;
+}
+
+.banner,
+button {
+    text-align: center;
+}
+
+/* sección nosotros */
+.nosotros {
+    padding: 20px 5%;
+    text-align: center;
+    margin: 40px 0px;
+}
+
+.nosotros__contenido {
+    margin: 15px;
+}
+
+/* línea decorativa */
+.linea {
+    width: 200px;
+    height: 3px;
+    background-color: #00857a;
+    margin: 10px auto;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+/* estilos de los botones */
+.boton {
+    background-color: #00857a;
+    padding: 10px 20px;
+    margin: 10px auto;
+    height: auto;
+    border-radius: 10px;
+    color: #f5f5f5;
+    font-weight: 700;
+    border-style: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #00453f;
+    box-shadow: 2px 3px 5px grey;
+    /* sombra al pasar el mouse */
+}
+
+/* sección de servicios */
+.servicios {
+    text-align: center;
+    margin: 50px 70px;
+}
+
+/* grid de servicios */
+.servicios__contenido {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    /* 4 columnas en escritorio */
+    gap: 20px;
+}
+
+/* imágenes de servicios */
+.servicios__imagenes img {
+    width: 100%;
+    height: 250px;
+    margin: 0 auto;
+    border-radius: 5px;
+    display: block;
+}
+
+/* texto debajo de las imágenes */
+.servicios__imagenes p {
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* estilos para evento */ 
+.evento {
+    background: #f5f5f5;
+    /* fondo claro */
+    padding: 50px 25px;
+    display: flex;
+    justify-content: center;
+}
+
+/* contenido centrado */
+.evento__contenido {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* título */
+.evento__titulo {
+    font-size: 25px;
+    color: #1a202c;
+    margin-bottom: 16px;
+    text-transform: capitalize;
+}
+
+/* descripción */
+.evento__descripcion {
+    font-size: 16px;
+    color: #4a5568;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* detalles */
+.evento__detalles {
+    margin-bottom: 30px;
+    /* text-align: left; */
+}
+
+.evento__detalles p {
+    margin: 5px 0;
+    font-size: 15px;
+    color: #2d3748;
+}
+
+.evento__detalles strong {
+    color: #1a202c;
+}
+
+/* sección de contacto  */
+.contacto {
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.contacto__contenido {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contacto__titulo {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #222;
+    text-transform: capitalize;
+}
+
+.contacto__descripcion {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* formulario */
+.contacto__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.form__grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.form__grupo label {
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form__grupo input,
+.form__grupo textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.form__grupo input:focus,
+.form__grupo textarea:focus {
+    outline: none;
+    border-color: #00857a;
+}
+
+
+/* footer con redes */
+.redes {
+    background-color: #000;
+    color: white;
+    height: 100px;
+    text-align: center;
+    padding: 20px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+i {
+    cursor: pointer;
+}
+
+/* espacio entre iconos */
+.espacio {
+    margin: 10px 15px;
+}
+
+
+/* responsive hasta 850px */
+@media (max-width:850px) {
+    .nav__menu-icon {
+        display: inline-flex;
+        width: 30px;
+        top: 30px;
+        transform: translate(-50%);
+        cursor: pointer;
+    }
+
+    /* menú lateral */
+    .nav__list {
+        display: block;
+        position: fixed;
+        z-index: 1000;
+        transition: right 0.5s;
+    }
+
+    .header__nav {
+        position: relative;
+    }
+
+    .header__nav ul {
+        float: none;
+        width: 200px;
+        position: fixed;
+        top: 0px;
+        bottom: 0;
+        background-color: black;
+        margin: 0;
+        padding-top: 20px;
+        right: -300px;
+        transition: 1s;
+    }
+
+    /* enlaces en columna */
+    .nav__list li {
+        display: block;
+        padding: 10px;
+        float: none;
+    }
+
+    .nav__item a {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    /* muestro el icono de cerrar */
+    .nav__list i {
+        display: block;
+        text-align: right;
+        position: absolute;
+        right: 50px;
+        cursor: pointer;
+        color: #f5f5f5;
+    }
+
+    /* cuando el menú se abre */
+    .nav__list.nav--open {
+        right: 0;
+    }
+}
+
+/* ajuste de tamaño del título en móviles pequeños */
+@media (max-width:460px) {
+    .header__title {
+        font-size: 35px;
+    }
+}
+
+/* banner responsive */
+@media (max-width:750px) {
+    .banner__content {
+        width: 80%;
+        padding: 15px;
+    }
+}
+
+/* servicios responsive */
+@media (max-width:750px) {
+    .servicios__contenido {
+        grid-template-columns: auto auto;
+        /* 2 columnas */
+    }
+}
+
+@media (max-width:650px) {
+    .servicios__contenido {
+        grid-template-columns: auto;
+        /* 1 columna */
+    }
+}
+
+
+/* responsive sección de eventos */
+
+@media (max-width: 768px) {
+    .evento__titulo {
+        font-size: 1.6rem;
+    }
+
+    .evento__descripcion {
+        font-size: 0.95rem;
+    }
+
+    .evento__detalles {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .evento__contenido {
+        padding: 1.5rem;
+    }
+
+    .evento__titulo {
+        font-size: 1.4rem;
+    }
+
+    .evento__descripcion {
+        font-size: 0.9rem;
+    }
+
+    .evento__boton {
+        width: 100%;
+        padding: 0.75rem;
+    }
+}
+
+/* responsive sección de contacto */
+@media (max-width: 600px) {
+    .contacto {
+        padding: 3rem 1.5rem;
+    }
+
+    .contacto__titulo {
+        font-size: 1.7rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

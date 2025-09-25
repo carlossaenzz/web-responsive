@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<!-- metadatos tag -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- google font: fuente Monserrat-->
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Thai:wght@100..900&">
+	<!-- fuente Opens Sans -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&">
+	<!-- libreria boxicon -->
+	<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+	<!-- favicon -->
+	<link rel="shortcut icon" href="assets/icons/favicon.png" type="image/x-icon">
+	<!-- estilos CSS -->
+	<link rel="stylesheet" href="css/styles.css">
+	<!-- titulo -->
+	<title>CodeCreativo - Academia de Programación</title>
+</head>
+
+<body>
+
+	<!-- este es el header principal -->
+	<header class="header">
+		<h1 class="header__title"><img src="assets/icons/favicon-512x512.png" alt=""></h1>
+		<!-- este es el menú de navegación principal -->
+		<nav class="header__nav">
+			<!-- lista de enlaces del menú -->
+			<ul class="nav__list" id="nav__list">
+				<!-- este es el icono de cerrar el menú en vista responsive -->
+				<li class="nav__item nav__item--close-icon nav--open"><i class='bx bx-x' style='color:#ffffff'></i></li>
+				<!-- enlaces normales del menú -->
+				<li class="nav__item"><a href="#">Inicio</a></li>
+				<li class="nav__item"><a href="#">Servicios</a></li>
+				<li class="nav__item"><a href="#">Eventos</a></li>
+				<li class="nav__item"><a href="#">Contáctenos</a></li>
+			</ul>
+			<!-- este es el icono de hamburguesa para abrir el menú responsive -->
+			<div class="nav__menu-icon" id="nav__menu-icon">
+				<i class='bx bx-menu' style='color:#ffffff'></i>
+			</div>
+		</nav>
+	</header>
+
+	<!-- este es el banner principal -->
+	<section class="banner">
+		<!-- este div centra el contenido dentro del banner -->
+		<div class="banner__content">
+			<!-- titulo del banner -->
+			<h2 class="banner__title">🚀 CodeCreativo</h2>
+			<!-- texto debajo del título del banner -->
+			<p class="banner__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga accusantium veniam tempora vero cupiditate quae libero iusto! Sit commodi voluptate quasi.</p>
+			<button class="boton">Conócenos</button>
+		</div>
+	</section>
+
+	<!-- sección sobre nosotros -->
+	<section class="nosotros">
+		<h2 class="nosotros__title">¿Quiénes somos?</h2>
+		<!-- esta es la línea decorativa debajo del título -->
+		<div class="linea"></div>
+		<!-- texto de ejemplo, luego lo reemplazaré con contenido real -->
+		<p class="nosotros__contenido">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla quidem amet ut, aut voluptatibus aliquam illo qui officiis ipsum nemo accusamus placeat dignissimos, consequuntur exercitationem impedit ea tenetur quod cumque quia optio blanditiis explicabo ex recusandae magnam! Aliquam, adipisci impedit.
+			reales.</p>
+		<button class="boton">ver más</button>
+	</section>
+
+	<!-- sección de servicios -->
+	<section class="servicios">
+		<h2 class="servicios__title">Servicios</h2>
+		<div class="linea"></div>
+		<!-- grid de servicios con imágenes -->
+		<div class="servicios__contenido">
+			<div class="servicios__imagenes">
+				<img src="assets/img/ai-generated.jpg" alt="imagen de diseño 3d">
+				<p>Lorem, ipsum dolor.</p>
+				<button class="boton">ver más</button>
+			</div>
+			<div class="servicios__imagenes">
+				<img src="assets/img/programming.jpg" alt="imagen de programación en la nube">
+				<p>Lorem, ipsum dolor.</p>
+				<button class="boton">ver más</button>
+			</div>
+			<div class="servicios__imagenes">
+				<img src="assets/img/nube-host.jpg" alt="imagen de soporte técnico">
+				<p>Lorem, ipsum dolor.</p>
+				<button class="boton">ver más</button>
+			</div>
+			<div class="servicios__imagenes">
+				<img src="assets/img/service-web.jpg" alt="imagen de desarrollo web">
+				<p>Lorem, ipsum dolor.</p>
+				<button class="boton">ver más</button>
+			</div>
+		</div>
+	</section>
+
+
+	<!-- eventos -->
+	<section class="evento">
+		<div class="evento__contenido">
+			<h2 class="evento__titulo">evento destacado: hackathon creativa 2025</h2>
+			<p class="evento__descripcion">
+				Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ex, possimus. Doloribus dignissimos recusandae impedit! Facere doloremque, beatae quia quis suscipit sed nulla consequuntur dolorum, vitae voluptas aliquid minima doloribus rem ducimus ullam numquam repudiandae ipsa?
+			</p>
+			<div class="evento__detalles">
+				<p><strong>📅 fecha:</strong> 15 - 16 de septiembre, 2025</p>
+				<p><strong>📍 lugar:</strong> centro de innovación digital, bogotá</p>
+				<p><strong>🎟️ registro:</strong> abierto hasta el 10 de septiembre</p>
+			</div>
+			<button class="boton">registrarme ahora</button>
+		</div>
+	</section>
+
+
+	<!-- contacto -->
+	<section class="contacto" id="contacto">
+		<div class="contacto__contenido">
+			<h2 class="contacto__titulo">contacto</h2>
+			<p class="contacto__descripcion">
+				¿quieres unirte a la academia? completa el formulario y empieza tu camino como programador.
+			</p>
+
+			<!-- formulario -->
+			<form action="#" method="post" class="contacto__form">
+				<div class="form__grupo">
+					<label for="nombre">nombre</label>
+					<input type="text" id="nombre" name="nombre" required />
+				</div>
+
+				<div class="form__grupo">
+					<label for="email">correo electrónico</label>
+					<input type="email" id="email" name="email" required />
+				</div>
+
+				<div class="form__grupo">
+					<label for="mensaje">mensaje</label>
+					<textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+				</div>
+				<!-- boton -->
+				<button type="submit" class="boton">enviar mensaje</button>
+			</form>
+		</div>
+	</section>
+
+	<!-- footer con redes sociales -->
+	<footer class="redes">
+		<h2 class="redes__title">síguenos en:</h2>
+		<i class='bx bxl-instagram bx-sm bx-burst-hover espacio' style='color:#ffffff'></i>
+		<i class='bx bxl-facebook bx-sm bx-burst-hover espacio' style='color:#ffffff'></i>
+		<i class='bx bxl-youtube bx-sm bx-burst-hover espacio' style='color:#ffffff'></i>
+		<i class='bx bxl-linkedin bx-sm bx-burst-hover espacio' style='color:#ffffff'></i>
+	</footer>
+
+	<!-- archivo JavaScript -->
+	<script src="js/main.js"></script>
+</body>
+
+</html>
